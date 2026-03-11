@@ -3,6 +3,7 @@
 [![Velog](https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@kangyeon9525/posts)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:kangyeon9525@gmail.com)
 
+[![Kangyeon's GitHub stats](https://github-readme-stats.vercel.app/api?username=kangyeon9525)](https://github.com/anuraghazra/github-readme-stats)
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=kky9525)](https://solved.ac/kky9525/)
 
 <!--
